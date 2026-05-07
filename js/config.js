@@ -5,6 +5,6 @@ window._config = {
         region: 'us-east-1'
     },
     api: {
-        invokeUrl: ''
+        invokeUrl: 'https://tdtz3eic3j.execute-api.us-east-1.amazonaws.com/dev'
     }
 };
